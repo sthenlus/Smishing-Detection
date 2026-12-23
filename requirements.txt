@@ -1,8 +1,11 @@
-pandas
+# Python 3.12 veya üstü gerekir.
+# Denenen sürümler: Python 3.14, torch 2.16, transformers 5.27, scikit-learn 1.10, numpy 2.5, pandas 3.1, scipy 1.18, matplotlib 3.11
+# NVIDIA ekran kartı için torch'u önce şu adresten kurun:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu132
 numpy
-scikit-learn
+pandas
+scipy
+scikit-learn>=1.10
 matplotlib
-seaborn
-tqdm
-torch --index-url https://download.pytorch.org/whl/cpu
+torch
 transformers

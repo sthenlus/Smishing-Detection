@@ -1,0 +1,6 @@
+{
+  "bert_model": "dbmdz/bert-base-turkish-cased",
+  "max_tokens": 128,
+  "training_messages": 6838,
+  "threshold": 0.35
+}

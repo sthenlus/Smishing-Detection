@@ -1,0 +1,614 @@
+{
+  "esik": {
+    "secilen": {
+      "tfidf": [
+        0.6,
+        0.55,
+        0.65,
+        0.55,
+        0.6
+      ],
+      "duz": [
+        0.4,
+        0.25,
+        0.4,
+        0.35,
+        0.4
+      ],
+      "dayanikli": [
+        0.2,
+        0.55,
+        0.15,
+        0.35,
+        0.65
+      ]
+    },
+    "sonuc": {
+      "duz": {
+        "tablo": {
+          "Sabit 0.50": {
+            "cost": 0.03141133333333333,
+            "accuracy": 0.980577,
+            "f1": 0.9607185034562713,
+            "recall": 0.9519830998596848,
+            "false_alarm": 0.009907701308441829
+          },
+          "Sabit (doğrulamada seçilen)": {
+            "cost": 0.03362433333333333,
+            "accuracy": 0.9774056666666666,
+            "f1": 0.9547968084380989,
+            "recall": 0.9558176137632174,
+            "false_alarm": 0.01541023935692124
+          },
+          "Double Q-Learning": {
+            "cost": 0.033424,
+            "accuracy": 0.9777173333333333,
+            "f1": 0.9553610099442247,
+            "recall": 0.9553724855245728,
+            "false_alarm": 0.014847032109916988
+          },
+          "Kâhin (üst sınır)": {
+            "cost": 0.030315666666666668,
+            "accuracy": 0.9808006666666667,
+            "f1": 0.96127970720036,
+            "recall": 0.9554720798955867,
+            "false_alarm": 0.010772553517199412
+          }
+        },
+        "ajan_eksi_sabit_maliyet_turlar": [
+          1.0000000000000043e-05,
+          -0.001925,
+          0.00025666666666666654,
+          -0.00022999999999999984,
+          0.0008866666666666665
+        ]
+      },
+      "dayanikli": {
+        "tablo": {
+          "Sabit 0.50": {
+            "cost": 0.030439,
+            "accuracy": 0.979643,
+            "f1": 0.9593066052583877,
+            "recall": 0.9596143552754668,
+            "false_alarm": 0.013692691720245617
+          },
+          "Sabit (doğrulamada seçilen)": {
+            "cost": 0.029992,
+            "accuracy": 0.9794833333333334,
+            "f1": 0.9590822940058932,
+            "recall": 0.962041350760332,
+            "false_alarm": 0.014713574318482962
+          },
+          "Double Q-Learning": {
+            "cost": 0.030840000000000003,
+            "accuracy": 0.9792143333333333,
+            "f1": 0.9584915985232427,
+            "recall": 0.9597198851076417,
+            "false_alarm": 0.014300358153040121
+          },
+          "Kâhin (üst sınır)": {
+            "cost": 0.028049666666666667,
+            "accuracy": 0.9815673333333335,
+            "f1": 0.9630727577820513,
+            "recall": 0.961465148647545,
+            "false_alarm": 0.011749128333282741
+          }
+        },
+        "ajan_eksi_sabit_maliyet_turlar": [
+          0.00020666666666666666,
+          -0.0004666666666666665,
+          -0.000395,
+          0.004203333333333333,
+          0.0006916666666666665
+        ]
+      }
+    },
+    "ornek": {
+      "wave": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "agent": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.2,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.1,
+        0.05,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.35,
+        0.2,
+        0.35,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.2,
+        0.2,
+        0.25,
+        0.2,
+        0.25,
+        0.25,
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ],
+      "fixed": 0.2
+    }
+  },
+  "temiz": {
+    "tfidf": {
+      "accuracy": 0.9799491246446207,
+      "precision": 0.9883405639913232,
+      "recall": 0.9756423982869379,
+      "f1": 0.9819504310344828,
+      "tp": 3645,
+      "fp": 43,
+      "fn": 91,
+      "tn": 2904,
+      "recall_smishing": 0.9371688115064345,
+      "recall_reklam": 0.9966873706004141,
+      "false_alarm_bildirim": 0.036688617121354655,
+      "false_alarm_sohbet": 0.0021231422505307855,
+      "smishing_turu": {
+        "banka": {
+          "mesaj": 35,
+          "tehdit_denen": 0.5142857142857142
+        },
+        "diger": {
+          "mesaj": 198,
+          "tehdit_denen": 0.8484848484848485
+        },
+        "e-devlet": {
+          "mesaj": 1,
+          "tehdit_denen": 1.0
+        },
+        "fatura": {
+          "mesaj": 5,
+          "tehdit_denen": 0.6
+        },
+        "hukuk": {
+          "mesaj": 1002,
+          "tehdit_denen": 0.9920159680638723
+        },
+        "kargo": {
+          "mesaj": 52,
+          "tehdit_denen": 0.6730769230769231
+        },
+        "odul": {
+          "mesaj": 18,
+          "tehdit_denen": 0.7777777777777778
+        },
+        "vergi": {
+          "mesaj": 10,
+          "tehdit_denen": 0.5
+        }
+      },
+      "egitime_benzerlik": {
+        "0.00-0.45": {
+          "smishing": {
+            "mesaj": 181,
+            "tehdit_denen": 0.7513812154696132
+          },
+          "bildirim": {
+            "mesaj": 424,
+            "tehdit_denen": 0.06132075471698113
+          }
+        },
+        "0.45-0.60": {
+          "smishing": {
+            "mesaj": 351,
+            "tehdit_denen": 0.9458689458689459
+          },
+          "bildirim": {
+            "mesaj": 296,
+            "tehdit_denen": 0.02702702702702703
+          }
+        },
+        "0.60-0.81": {
+          "smishing": {
+            "mesaj": 789,
+            "tehdit_denen": 0.9759188846641318
+          },
+          "bildirim": {
+            "mesaj": 343,
+            "tehdit_denen": 0.014577259475218658
+          }
+        }
+      }
+    },
+    "duz": {
+      "accuracy": 0.975310489301212,
+      "precision": 0.9877082764272057,
+      "recall": 0.9678800856531049,
+      "f1": 0.9776936595917264,
+      "tp": 3616,
+      "fp": 45,
+      "fn": 120,
+      "tn": 2902,
+      "recall_smishing": 0.9205147615442847,
+      "recall_reklam": 0.9937888198757764,
+      "false_alarm_bildirim": 0.036688617121354655,
+      "false_alarm_sohbet": 0.0031847133757961785,
+      "smishing_turu": {
+        "banka": {
+          "mesaj": 35,
+          "tehdit_denen": 0.45714285714285713
+        },
+        "diger": {
+          "mesaj": 198,
+          "tehdit_denen": 0.8131313131313131
+        },
+        "e-devlet": {
+          "mesaj": 1,
+          "tehdit_denen": 1.0
+        },
+        "fatura": {
+          "mesaj": 5,
+          "tehdit_denen": 0.6
+        },
+        "hukuk": {
+          "mesaj": 1002,
+          "tehdit_denen": 0.9910179640718563
+        },
+        "kargo": {
+          "mesaj": 52,
+          "tehdit_denen": 0.6153846153846154
+        },
+        "odul": {
+          "mesaj": 18,
+          "tehdit_denen": 0.2222222222222222
+        },
+        "vergi": {
+          "mesaj": 10,
+          "tehdit_denen": 0.6
+        }
+      },
+      "egitime_benzerlik": {
+        "0.00-0.45": {
+          "smishing": {
+            "mesaj": 181,
+            "tehdit_denen": 0.6574585635359116
+          },
+          "bildirim": {
+            "mesaj": 424,
+            "tehdit_denen": 0.06132075471698113
+          }
+        },
+        "0.45-0.60": {
+          "smishing": {
+            "mesaj": 351,
+            "tehdit_denen": 0.9458689458689459
+          },
+          "bildirim": {
+            "mesaj": 296,
+            "tehdit_denen": 0.02702702702702703
+          }
+        },
+        "0.60-0.81": {
+          "smishing": {
+            "mesaj": 789,
+            "tehdit_denen": 0.9695817490494296
+          },
+          "bildirim": {
+            "mesaj": 343,
+            "tehdit_denen": 0.014577259475218658
+          }
+        }
+      }
+    },
+    "dayanikli": {
+      "accuracy": 0.9768068232829568,
+      "precision": 0.988273793291519,
+      "recall": 0.9700214132762313,
+      "f1": 0.9790625422126165,
+      "tp": 3624,
+      "fp": 43,
+      "fn": 112,
+      "tn": 2904,
+      "recall_smishing": 0.927327781983346,
+      "recall_reklam": 0.9933747412008281,
+      "false_alarm_bildirim": 0.03574788334901223,
+      "false_alarm_sohbet": 0.002653927813163482,
+      "guven_araligi": {
+        "accuracy": [
+          0.9723373752777148,
+          0.9809269769600399
+        ],
+        "precision": [
+          0.9842804811231276,
+          0.9919174987954209
+        ],
+        "recall": [
+          0.9625679281478897,
+          0.9765639878020751
+        ],
+        "f1": [
+          0.9743659024454369,
+          0.9832803111540156
+        ],
+        "recall_smishing": [
+          0.8918047003365142,
+          0.9518634769627762
+        ]
+      },
+      "smishing_turu": {
+        "banka": {
+          "mesaj": 35,
+          "tehdit_denen": 0.4
+        },
+        "diger": {
+          "mesaj": 198,
+          "tehdit_denen": 0.8282828282828283
+        },
+        "e-devlet": {
+          "mesaj": 1,
+          "tehdit_denen": 1.0
+        },
+        "fatura": {
+          "mesaj": 5,
+          "tehdit_denen": 0.4
+        },
+        "hukuk": {
+          "mesaj": 1002,
+          "tehdit_denen": 0.9940119760479041
+        },
+        "kargo": {
+          "mesaj": 52,
+          "tehdit_denen": 0.6923076923076923
+        },
+        "odul": {
+          "mesaj": 18,
+          "tehdit_denen": 0.3888888888888889
+        },
+        "vergi": {
+          "mesaj": 10,
+          "tehdit_denen": 0.5
+        }
+      },
+      "egitime_benzerlik": {
+        "0.00-0.45": {
+          "smishing": {
+            "mesaj": 181,
+            "tehdit_denen": 0.6685082872928176
+          },
+          "bildirim": {
+            "mesaj": 424,
+            "tehdit_denen": 0.049528301886792456
+          }
+        },
+        "0.45-0.60": {
+          "smishing": {
+            "mesaj": 351,
+            "tehdit_denen": 0.9544159544159544
+          },
+          "bildirim": {
+            "mesaj": 296,
+            "tehdit_denen": 0.037162162162162164
+          }
+        },
+        "0.60-0.81": {
+          "smishing": {
+            "mesaj": 789,
+            "tehdit_denen": 0.9746514575411914
+          },
+          "bildirim": {
+            "mesaj": 343,
+            "tehdit_denen": 0.01749271137026239
+          }
+        }
+      }
+    }
+  },
+  "saldiri": {
+    "tfidf": {
+      "leet": 0.9582441113490364,
+      "ayrac": 0.9609207708779444,
+      "yazim": 0.9593147751605996,
+      "dolgu": 0.9063169164882227,
+      "bosluk": 0.9611884368308351,
+      "benzer_harf": 0.9520877944325482,
+      "karisik_harf": 0.9748394004282656,
+      "ortalama": 0.9532731722239217,
+      "gorulmemis_ortalama": 0.9627052105638829,
+      "en_kotu": 0.8883832976445396,
+      "en_kotu_smishing": 0.7486752460257381,
+      "bozuk_normal_yanlis_alarm": 0.014251781472684086
+    },
+    "duz": {
+      "leet": 0.9718950749464668,
+      "ayrac": 0.9159528907922913,
+      "yazim": 0.9491434689507494,
+      "dolgu": 0.8281584582441114,
+      "bosluk": 0.9298715203426124,
+      "benzer_harf": 0.951017130620985,
+      "karisik_harf": 0.9424518201284796,
+      "ortalama": 0.9269271948608139,
+      "gorulmemis_ortalama": 0.9411134903640256,
+      "en_kotu": 0.784796573875803,
+      "en_kotu_smishing": 0.5011355034065103,
+      "bozuk_normal_yanlis_alarm": 0.06481167288768239
+    },
+    "dayanikli": {
+      "leet": 0.9475374732334048,
+      "ayrac": 0.9520877944325482,
+      "yazim": 0.9547644539614561,
+      "dolgu": 0.9603854389721628,
+      "bosluk": 0.9504817987152034,
+      "benzer_harf": 0.8816916488222698,
+      "karisik_harf": 0.9534261241970021,
+      "ortalama": 0.942910676047721,
+      "gorulmemis_ortalama": 0.9285331905781584,
+      "en_kotu": 0.8222698072805139,
+      "en_kotu_smishing": 0.7153671461014383,
+      "bozuk_normal_yanlis_alarm": 0.02680692229385816
+    }
+  },
+  "asil_model_farki": {
+    "tfidf": {
+      "f1": [
+        -0.006200691936305622,
+        0.0004030579213761208
+      ],
+      "saldiri_recall": [
+        -0.015171374369513638,
+        -0.005805316086667501
+      ]
+    },
+    "duz": {
+      "f1": [
+        -0.0011387008726054693,
+        0.003908853458130732
+      ],
+      "saldiri_recall": [
+        0.0068453019159943574,
+        0.026428428160809984
+      ]
+    }
+  },
+  "karsilastirma": {
+    "yalnız sayısal özellikler": {
+      "accuracy": 0.8767020799042347,
+      "precision": 0.9521739130434783,
+      "recall": 0.8206638115631691,
+      "f1": 0.8815411155836688,
+      "tp": 3066,
+      "fp": 154,
+      "fn": 670,
+      "tn": 2793,
+      "recall_smishing": 0.5109765329295988,
+      "false_alarm_bildirim": 0.09783631232361242
+    },
+    "yalnız metin": {
+      "accuracy": 0.9760586562920844,
+      "precision": 0.991478834524464,
+      "recall": 0.9654710920770878,
+      "f1": 0.978302142663412,
+      "tp": 3607,
+      "fp": 31,
+      "fn": 129,
+      "tn": 2916,
+      "recall_smishing": 0.9137017411052233,
+      "false_alarm_bildirim": 0.028222013170272814
+    },
+    "[CLS] vektörü + sayısal": {
+      "accuracy": 0.9467305102498877,
+      "precision": 0.9579945799457995,
+      "recall": 0.9461991434689507,
+      "f1": 0.952060328575276,
+      "tp": 3535,
+      "fp": 155,
+      "fn": 201,
+      "tn": 2792,
+      "recall_smishing": 0.8554125662376987,
+      "false_alarm_bildirim": 0.1147695202257761
+    },
+    "metin + sayısal (tam model)": {
+      "accuracy": 0.9765075564866078,
+      "precision": 0.9920263953808084,
+      "recall": 0.9657387580299786,
+      "f1": 0.9787060897870609,
+      "tp": 3608,
+      "fp": 29,
+      "fn": 128,
+      "tn": 2918,
+      "recall_smishing": 0.9159727479182438,
+      "false_alarm_bildirim": 0.02539981185324553
+    }
+  }
+}

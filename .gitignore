@@ -1,0 +1,7 @@
+venv/
+win_venv/
+.venv/
+__pycache__/
+
+# main.py indirir (CC BY-NC 4.0 lisanslı, bu depoda dağıtılmaz)
+data/smishing_tr/
