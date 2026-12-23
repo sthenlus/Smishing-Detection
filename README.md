@@ -3,9 +3,9 @@
 Türkçe bir SMS'in **tehdit** olup olmadığını tahmin eder ve 0 ile 1 arasında bir skor verir. Tehdit burada iki şeyi kapsar: oltalama (smishing) mesajları ve istenmeyen reklamlar.
 
 ```text
-                               ┌─ BERTurk ─ CNN ─ BiLSTM ─┐
-SMS ─ temizleme ve maskeleme ──┤                          ├─ birleştirme ─ skor ─ eşik ─ TEHDİT / NORMAL
-                               └─ 9 sayısal özellik ──────┘
+                             ┌─ BERTurk ─ CNN ─ BiLSTM ─┐
+SMS ─ temizleme, maskeleme ──┤                          ├─ birleştirme ─ skor ─ eşik ─ karar
+                             └─ 9 sayısal özellik ──────┘
 ```
 
 ## Sonuçlar
